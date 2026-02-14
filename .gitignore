@@ -1,11 +1,8 @@
 /.phpunit.cache
 /node_modules
-/public/build
 /public/hot
 /public/storage
 /storage/*.key
-/vendor
-.env
 .env.backup
 .env.production
 .phpunit.result.cache
@@ -17,3 +14,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Shared hosting uchun vendor/ va public/build/ commit qilinadi
+# .env ham commit qilinadi (faqat template, production'da o'zgartiring)
